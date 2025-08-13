@@ -1,0 +1,797 @@
+{
+    "brand_name": "Dove",
+    "video_assessments": [
+        {
+            "video_uri": "gs://abcd_unilever/videos_junio/01_Videoloop 10s Dove Clínical.mp4",
+            "llms_evaluation": {
+                "evaluated_features": [
+                    {
+                        "id": "a_dynamic_start",
+                        "name": "Dynamic Start",
+                        "category": "Attract",
+                        "criteria": "The first shot in the video changes in less than 3 seconds.",
+                        "detected": true,
+                        "llm_explanation": "The first shot of a man in a white tank top in the bathroom changes to a shot of a man jogging outdoors at [00:00:02]. This shot change occurs within 3 seconds."
+                    },
+                    {
+                        "id": "a_quick_pacing",
+                        "name": "Quick Pacing",
+                        "category": "Attract",
+                        "criteria": "Within ANY 5 consecutive seconds there are 5 or more shots in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": true,
+                        "llm_explanation": "Number of shots: 5\n[00:00:00] Man adjusting his hair in the mirror\n[00:00:02] Man running on the street\n[00:00:03] Man standing on a bus\n[00:00:05] Man working at his desk\n[00:00:07] Dove Men + Care deodorant with text and logo"
+                    },
+                    {
+                        "id": "a_quick_pacing_1st_secs",
+                        "name": "Quick Pacing (First 5 seconds)",
+                        "category": "Attract",
+                        "criteria": "There are at least 5 shot changes or visual cuts detected in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": false,
+                        "llm_explanation": "There are only 4 shot changes detected in the first 5 seconds of the video.\nNumber of shots: 4\n[00:00:00] Man in white tank top in the bathroom\n[00:00:02] Man jogging outdoors\n[00:00:03] Man on a bus\n[00:00:05] Dove Men+Care deodorant"
+                    },
+                    {
+                        "id": "a_supers",
+                        "name": "Supers",
+                        "category": "Attract",
+                        "criteria": "Any supers (text overlays) have been incorporated at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "Supers are found at the following timestamps along with the text:\n[00:00:00] 96H DE PROTECCIÓN\n[00:00:00] 3 EN 1\n[00:00:02] ANTI SUDOR\n[00:00:04] ANTI OLOR\n[00:00:06] ANTI IRRITACIÓN\n[00:00:07] El cuidado lo cambia todo\n[00:00:08] Dove MEN +care"
+                    },
+                    {
+                        "id": "a_supers_with_audio",
+                        "name": "Supers with Audio",
+                        "category": "Attract",
+                        "criteria": "The speech heard in the audio of the video matches OR is contextually supportive of the overlaid text shown on screen.",
+                        "detected": false,
+                        "llm_explanation": "There is no audio or speech throughout the video, hence the criteria cannot be satisfied."
+                    },
+                    {
+                        "id": "b_brand_mention_speech",
+                        "name": "Brand Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no audio or speech in the video, hence the criteria cannot be satisfied."
+                    },
+                    {
+                        "id": "b_brand_mention_speech_1st_5_secs",
+                        "name": "Brand Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech in the video.",
+                        "detected": false,
+                        "llm_explanation": "The brand name Dove is not heard in the first 5 seconds of the video."
+                    },
+                    {
+                        "id": "b_brand_visuals",
+                        "name": "Brand Visuals",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The brand logo Dove is visible at [00:00:00] to [00:00:07] at the top-right corner of the screen. The brand name Dove is also shown in the product bottle at [00:00:08] and in text overlay at [00:00:08]."
+                    },
+                    {
+                        "id": "b_brand_visuals_1st_5_secs",
+                        "name": "Brand Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid in the video.",
+                        "detected": true,
+                        "llm_explanation": "The Dove logo appears in the upper right corner of the video frame throughout the first 5 seconds, specifically at timestamps [00:00:00] and [00:00:05]."
+                    },
+                    {
+                        "id": "b_product_mention_speech",
+                        "name": "Product Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no audio or speech throughout the video."
+                    },
+                    {
+                        "id": "b_product_mention_speech_1st_5_secs",
+                        "name": "Product Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audi or speech in the the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no audio in the first 5 seconds of the video, therefore the product names or the product categories are not heard in the speech in the video."
+                    },
+                    {
+                        "id": "b_product_mention_text",
+                        "name": "Product Mention (Text)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The product Dove Men +Care is shown in the product bottle at [00:00:07] and in the text overlay at [00:00:08]."
+                    },
+                    {
+                        "id": "b_product_mention_text_1st_5_secs",
+                        "name": "Product Mention (Text) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay in the video.",
+                        "detected": false,
+                        "llm_explanation": "The product or product category is not mentioned in the text in the first 5 seconds of the video."
+                    },
+                    {
+                        "id": "b_product_visuals",
+                        "name": "Product Visuals",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": true,
+                        "llm_explanation": "The Dove Men + Care deodorant bottle is shown at [00:00:07]."
+                    },
+                    {
+                        "id": "b_product_visuals_1st_5_secs",
+                        "name": "Product Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": true,
+                        "llm_explanation": "The Dove Men+Care deodorant is shown at [00:00:05]."
+                    },
+                    {
+                        "id": "c_overall_pacing",
+                        "name": "Overall Pacing",
+                        "category": "Connect",
+                        "criteria": "The pace of the video is greater than 2 seconds per shot/frame.",
+                        "detected": false,
+                        "llm_explanation": "The pace of the video is not greater than 2 seconds per shot/frame since there are at least 5 shot changes that occur in the first 8 seconds of the video."
+                    },
+                    {
+                        "id": "c_presence_of_people",
+                        "name": "Presence of People",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity at any time in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "People are present at the following timestamps:\n[00:00:00]\n[00:00:02]\n[00:00:03]\n[00:00:05]"
+                    },
+                    {
+                        "id": "c_presence_of_people_1st_5_secs",
+                        "name": "Presence of People (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "A man is present in the video from [00:00:00] to [00:00:05]. Specifically, a man in a tank top is visible from [00:00:00]-[00:00:01], a man jogging from [00:00:02]-[00:00:03], and a man on a bus from [00:00:04]-[00:00:05]."
+                    },
+                    {
+                        "id": "c_visible_face",
+                        "name": "Visible Face (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "At least one human face is present in the video. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "Faces are shown in the first 5 seconds of the video at the following timestamps: [00:00:00], [00:00:02], and [00:00:04]."
+                    },
+                    {
+                        "id": "c_visible_face_close_up",
+                        "name": "Visible Face (Close Up)",
+                        "category": "Connect",
+                        "criteria": "There is a close up of a human face at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "There is a close-up view of a man's face at [00:00:00], [00:00:02] and [00:00:05]."
+                    },
+                    {
+                        "id": "d_audio_speech_early_1st_5_secs",
+                        "name": "Audio Early (First 5 seconds)",
+                        "category": "Direct",
+                        "criteria": "Speech is detected in the audio of the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no speech detected in the first five seconds of the video."
+                    },
+                    {
+                        "id": "d_call_to_action_speech",
+                        "name": "Call To Action (Speech)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no audio or speech throughout the video."
+                    },
+                    {
+                        "id": "d_call_to_action_text",
+                        "name": "Call To Action (Text)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is detected in the video supers (overlaid text) at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no call to action detected in any text overlay throughout the video."
+                    }
+                ]
+            }
+        },
+        {
+            "video_uri": "gs://abcd_unilever/videos_junio/02_Videoloop 10s Dove Inspiración 1.mp4",
+            "llms_evaluation": {
+                "evaluated_features": [
+                    {
+                        "id": "a_dynamic_start",
+                        "name": "Dynamic Start",
+                        "category": "Attract",
+                        "criteria": "The first shot in the video changes in less than 3 seconds.",
+                        "detected": false,
+                        "llm_explanation": "The first shot in the video does not change in less than 3 seconds. The shot remains the same for the first five seconds of the video."
+                    },
+                    {
+                        "id": "a_quick_pacing",
+                        "name": "Quick Pacing",
+                        "category": "Attract",
+                        "criteria": "Within ANY 5 consecutive seconds there are 5 or more shots in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": false,
+                        "llm_explanation": "Number of shots: 2\nShot 1: [00:00:00 to 00:00:04] A man with a towel wrapped around his neck in front of a mirror.\nShot 2: [00:00:05 to 00:00:09] CAMBIA EL JUEGO\nEL CUIDADO LO CAMBIA TODO\nDove\nMEN +care"
+                    },
+                    {
+                        "id": "a_quick_pacing_1st_secs",
+                        "name": "Quick Pacing (First 5 seconds)",
+                        "category": "Attract",
+                        "criteria": "There are at least 5 shot changes or visual cuts detected in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": false,
+                        "llm_explanation": "There are no shot changes or visual cuts in the first five seconds of the video. Number of shots: 1"
+                    },
+                    {
+                        "id": "a_supers",
+                        "name": "Supers",
+                        "category": "Attract",
+                        "criteria": "Any supers (text overlays) have been incorporated at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The following supers are present in the video:\n[00:00:00 to 00:00:04] Sentirse bien no es opcional es + que esencial\n[00:00:05 to 00:00:09] CAMBIA EL JUEGO\nEL CUIDADO LO CAMBIA TODO\nDove\nMEN +care"
+                    },
+                    {
+                        "id": "a_supers_with_audio",
+                        "name": "Supers with Audio",
+                        "category": "Attract",
+                        "criteria": "The speech heard in the audio of the video matches OR is contextually supportive of the overlaid text shown on screen.",
+                        "detected": true,
+                        "llm_explanation": "[00:00:00 to 00:00:04] The audio in the video says 'Sentirse bien, no es opcional, es más que esencial' which matches the text overlay displayed on the screen during the same timeframe."
+                    },
+                    {
+                        "id": "b_brand_mention_speech",
+                        "name": "Brand Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "The brand name Dove is not mentioned in the speech of the video."
+                    },
+                    {
+                        "id": "b_brand_mention_speech_1st_5_secs",
+                        "name": "Brand Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech in the video.",
+                        "detected": false,
+                        "llm_explanation": "The brand name Dove is not heard in the speech of the video."
+                    },
+                    {
+                        "id": "b_brand_visuals",
+                        "name": "Brand Visuals",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The Dove logo and Dove Men+Care are shown from [00:00:07 to 00:00:09]."
+                    },
+                    {
+                        "id": "b_brand_visuals_1st_5_secs",
+                        "name": "Brand Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid in the video.",
+                        "detected": true,
+                        "llm_explanation": "The brand logo for Dove is visible at the timestamp [00:00:00] in the top-right corner of the video."
+                    },
+                    {
+                        "id": "b_product_mention_speech",
+                        "name": "Product Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "The branded product name or product category is not mentioned in the audio of the video."
+                    },
+                    {
+                        "id": "b_product_mention_speech_1st_5_secs",
+                        "name": "Product Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audi or speech in the the video.",
+                        "detected": false,
+                        "llm_explanation": "No Dove Men+Care products are mentioned in the speech of the video."
+                    },
+                    {
+                        "id": "b_product_mention_text",
+                        "name": "Product Mention (Text)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The product Dove Men+Care is shown from [00:00:07 to 00:00:09]."
+                    },
+                    {
+                        "id": "b_product_mention_text_1st_5_secs",
+                        "name": "Product Mention (Text) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay in the video.",
+                        "detected": false,
+                        "llm_explanation": "None of the listed Dove products are mentioned in the text overlay of the video."
+                    },
+                    {
+                        "id": "b_product_visuals",
+                        "name": "Product Visuals",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": false,
+                        "llm_explanation": "No product is visually present at any time in the video."
+                    },
+                    {
+                        "id": "b_product_visuals_1st_5_secs",
+                        "name": "Product Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": false,
+                        "llm_explanation": "No Dove products are visually present in the video."
+                    },
+                    {
+                        "id": "c_overall_pacing",
+                        "name": "Overall Pacing",
+                        "category": "Connect",
+                        "criteria": "The pace of the video is greater than 2 seconds per shot/frame.",
+                        "detected": true,
+                        "llm_explanation": "The video has two shots. The first shot lasts 4 seconds and the second shot lasts 5 seconds."
+                    },
+                    {
+                        "id": "c_presence_of_people",
+                        "name": "Presence of People",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity at any time in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "A person is shown from [00:00:00 to 00:00:04]."
+                    },
+                    {
+                        "id": "c_presence_of_people_1st_5_secs",
+                        "name": "Presence of People (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "A person is shown throughout the video starting at the timestamp [00:00:00]."
+                    },
+                    {
+                        "id": "c_visible_face",
+                        "name": "Visible Face (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "At least one human face is present in the video. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "A man's face is visible throughout the video starting at the timestamp [00:00:00]."
+                    },
+                    {
+                        "id": "c_visible_face_close_up",
+                        "name": "Visible Face (Close Up)",
+                        "category": "Connect",
+                        "criteria": "There is a close up of a human face at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "A close up of a man's face is shown from [00:00:00 to 00:00:04]."
+                    },
+                    {
+                        "id": "d_audio_speech_early_1st_5_secs",
+                        "name": "Audio Early (First 5 seconds)",
+                        "category": "Direct",
+                        "criteria": "Speech is detected in the audio of the video.",
+                        "detected": true,
+                        "llm_explanation": "Speech is present in the audio from [00:00:00] to [00:00:04] in the video."
+                    },
+                    {
+                        "id": "d_call_to_action_speech",
+                        "name": "Call To Action (Speech)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "No call to action is heard or mentioned in the speech of the video."
+                    },
+                    {
+                        "id": "d_call_to_action_text",
+                        "name": "Call To Action (Text)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is detected in the video supers (overlaid text) at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "No call to action is detected in any text overlay in the video."
+                    }
+                ]
+            }
+        },
+        {
+            "video_uri": "gs://abcd_unilever/videos_junio/03_Videoloop 10s Dove Inspiración 2.mp4",
+            "llms_evaluation": {
+                "evaluated_features": [
+                    {
+                        "id": "a_dynamic_start",
+                        "name": "Dynamic Start",
+                        "category": "Attract",
+                        "criteria": "The first shot in the video changes in less than 3 seconds.",
+                        "detected": false,
+                        "llm_explanation": "The first shot changes at [00:00:03], which is more than 3 seconds."
+                    },
+                    {
+                        "id": "a_quick_pacing",
+                        "name": "Quick Pacing",
+                        "category": "Attract",
+                        "criteria": "Within ANY 5 consecutive seconds there are 5 or more shots in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": true,
+                        "llm_explanation": "Number of shots: 6\n[00:00:00] Three men sitting on a couch and laughing.\n[00:00:02] Three men in soccer outfits with arms around each other.\n[00:00:04] Close up of a man smiling and looking up.\n[00:00:07] Side view of a man running fingers through his hair.\n[00:00:08] Black background with the Dove logo.\n[00:00:09] Dove Men +Care logo on a black background."
+                    },
+                    {
+                        "id": "a_quick_pacing_1st_secs",
+                        "name": "Quick Pacing (First 5 seconds)",
+                        "category": "Attract",
+                        "criteria": "There are at least 5 shot changes or visual cuts detected in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": false,
+                        "llm_explanation": "Number of shots: 3\n[00:00:00] Three friends sitting on a sofa and smiling.\n[00:00:03] Three young men hugging in a football field.\n[00:00:05] Dove logo."
+                    },
+                    {
+                        "id": "a_supers",
+                        "name": "Supers",
+                        "category": "Attract",
+                        "criteria": "Any supers (text overlays) have been incorporated at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The following supers are found:\n[00:00:00] comparte + \n[00:00:03] apóyate + \n[00:00:05] emociónate + \n[00:00:07] cuídate + \n[00:00:08] El cuidado lo cambia todo"
+                    },
+                    {
+                        "id": "a_supers_with_audio",
+                        "name": "Supers with Audio",
+                        "category": "Attract",
+                        "criteria": "The speech heard in the audio of the video matches OR is contextually supportive of the overlaid text shown on screen.",
+                        "detected": false,
+                        "llm_explanation": "There is no audio in the video that matches or contextually supports the text shown on screen."
+                    },
+                    {
+                        "id": "b_brand_mention_speech",
+                        "name": "Brand Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "The brand name Dove is not heard at any point in the video."
+                    },
+                    {
+                        "id": "b_brand_mention_speech_1st_5_secs",
+                        "name": "Brand Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech in the video.",
+                        "detected": false,
+                        "llm_explanation": "The brand Dove is not mentioned in the speech of the video."
+                    },
+                    {
+                        "id": "b_brand_visuals",
+                        "name": "Brand Visuals",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The brand name Dove is displayed starting from [00:00:09] along with the brand logo."
+                    },
+                    {
+                        "id": "b_brand_visuals_1st_5_secs",
+                        "name": "Brand Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid in the video.",
+                        "detected": true,
+                        "llm_explanation": "The Dove logo is visible throughout the video and at [00:00:05] the Dove logo with the tagline \"Dove Men + Care\" is presented."
+                    },
+                    {
+                        "id": "b_product_mention_speech",
+                        "name": "Product Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "None of the product names Dove Men Care, Dove Men +Care, Dove Men + Care or product categories such as Deodorant are mentioned in the audio."
+                    },
+                    {
+                        "id": "b_product_mention_speech_1st_5_secs",
+                        "name": "Product Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audi or speech in the the video.",
+                        "detected": false,
+                        "llm_explanation": "Neither the products nor the product categories are mentioned in the speech."
+                    },
+                    {
+                        "id": "b_product_mention_text",
+                        "name": "Product Mention (Text)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The product Dove Men +Care is present at [00:00:09]"
+                    },
+                    {
+                        "id": "b_product_mention_text_1st_5_secs",
+                        "name": "Product Mention (Text) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay in the video.",
+                        "detected": true,
+                        "llm_explanation": "At [00:00:05] \"Dove Men + Care\" is shown on screen."
+                    },
+                    {
+                        "id": "b_product_visuals",
+                        "name": "Product Visuals",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": false,
+                        "llm_explanation": "No Dove Men Care, Dove Men +Care, Dove Men + Care or Deodorant products are visually present at any time in the video."
+                    },
+                    {
+                        "id": "b_product_visuals_1st_5_secs",
+                        "name": "Product Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": false,
+                        "llm_explanation": "None of the products are present visually in the video."
+                    },
+                    {
+                        "id": "c_overall_pacing",
+                        "name": "Overall Pacing",
+                        "category": "Connect",
+                        "criteria": "The pace of the video is greater than 2 seconds per shot/frame.",
+                        "detected": false,
+                        "llm_explanation": "The video pace is not greater than 2 seconds per shot or frame. Shots are changing every 2 to 3 seconds."
+                    },
+                    {
+                        "id": "c_presence_of_people",
+                        "name": "Presence of People",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity at any time in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "There are three men present at [00:00:00], three soccer players present at [00:00:02], and a man present at [00:00:04]-[00:00:07]"
+                    },
+                    {
+                        "id": "c_presence_of_people_1st_5_secs",
+                        "name": "Presence of People (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "People are shown from [00:00:00] to [00:00:05] in the video."
+                    },
+                    {
+                        "id": "c_visible_face",
+                        "name": "Visible Face (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "At least one human face is present in the video. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "From [00:00:00] to [00:00:05] human faces are shown in the video."
+                    },
+                    {
+                        "id": "c_visible_face_close_up",
+                        "name": "Visible Face (Close Up)",
+                        "category": "Connect",
+                        "criteria": "There is a close up of a human face at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "There is a close-up shot of a man's face present at [00:00:04]-[00:00:07]."
+                    },
+                    {
+                        "id": "d_audio_speech_early_1st_5_secs",
+                        "name": "Audio Early (First 5 seconds)",
+                        "category": "Direct",
+                        "criteria": "Speech is detected in the audio of the video.",
+                        "detected": true,
+                        "llm_explanation": "Speech is detected in the video."
+                    },
+                    {
+                        "id": "d_call_to_action_speech",
+                        "name": "Call To Action (Speech)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "No call to action is heard in the video."
+                    },
+                    {
+                        "id": "d_call_to_action_text",
+                        "name": "Call To Action (Text)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is detected in the video supers (overlaid text) at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There is no call to action detected in the video."
+                    }
+                ]
+            }
+        },
+        {
+            "video_uri": "gs://abcd_unilever/videos_junio/04_Videoloop 10s Dove Invisible.mp4",
+            "llms_evaluation": {
+                "evaluated_features": [
+                    {
+                        "id": "a_dynamic_start",
+                        "name": "Dynamic Start",
+                        "category": "Attract",
+                        "criteria": "The first shot in the video changes in less than 3 seconds.",
+                        "detected": true,
+                        "llm_explanation": "The first shot of a man taking off his shirt changes to a solid color background at [00:00:02]. This confirms that the first shot changes in less than 3 seconds."
+                    },
+                    {
+                        "id": "a_quick_pacing",
+                        "name": "Quick Pacing",
+                        "category": "Attract",
+                        "criteria": "Within ANY 5 consecutive seconds there are 5 or more shots in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": true,
+                        "llm_explanation": "Between [00:00:00-00:00:05] there are 7 shots.\nNumber of shots: 7\n[00:00:00] A man is removing his black shirt.\n[00:00:01] A man is pulling down his shirt.\n[00:00:02] Fade transition to black background.\n[00:00:03] A man is jogging.\n[00:00:04] A man is jogging.\n[00:00:05] A man is lifting himself on an exercise equipment.\n[00:00:07] Fade transition to black background."
+                    },
+                    {
+                        "id": "a_quick_pacing_1st_secs",
+                        "name": "Quick Pacing (First 5 seconds)",
+                        "category": "Attract",
+                        "criteria": "There are at least 5 shot changes or visual cuts detected in the video. These include hard cuts, soft transitions and camera changes such as camera pans, swipes, zooms, depth of field changes, tracking shots and movement of the camera.",
+                        "detected": true,
+                        "llm_explanation": "Number of shots: 7\n[00:00:00] Man taking off shirt\n[00:00:02] Solid gray background\n[00:00:03] Man running on sidewalk\n[00:00:05] Close-up of armpit\n[00:00:06] Man putting on deodorant\n[00:00:07] Shot of product against dark background\n[00:00:08] Man running on sidewalk"
+                    },
+                    {
+                        "id": "a_supers",
+                        "name": "Supers",
+                        "category": "Attract",
+                        "criteria": "Any supers (text overlays) have been incorporated at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The following supers are present in the video:\n[00:00:00] Marcar la diferencia\n[00:00:01] Sin marcar tu ropa\n[00:00:02] LO\n[00:00:04] 72H DE PROTECCIÓN\n[00:00:05] Tecnología Anti-manchas blancas y amarillas.\n[00:00:08] El cuidado lo cambia todo"
+                    },
+                    {
+                        "id": "a_supers_with_audio",
+                        "name": "Supers with Audio",
+                        "category": "Attract",
+                        "criteria": "The speech heard in the audio of the video matches OR is contextually supportive of the overlaid text shown on screen.",
+                        "detected": true,
+                        "llm_explanation": "The speech matches the supers found.\n[00:00:00] Marcar la diferencia - Make the difference\n[00:00:01] Sin marcar tu ropa - Without marking your clothes\n[00:00:02] LO - IT\n[00:00:04] 72H DE PROTECCIÓN - 72H PROTECTION\n[00:00:05] Tecnología Anti-manchas blancas y amarillas - Anti-white and yellow stain technology\n[00:00:08] El cuidado lo cambia todo - Care changes everything"
+                    },
+                    {
+                        "id": "b_brand_mention_speech",
+                        "name": "Brand Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The brand Dove is mentioned at [00:00:09] in the speech of the video."
+                    },
+                    {
+                        "id": "b_brand_mention_speech_1st_5_secs",
+                        "name": "Brand Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The brand name is heard in the audio or speech in the video.",
+                        "detected": false,
+                        "llm_explanation": "The brand name \"Dove\" is not mentioned in the speech in the first 5 seconds of the video."
+                    },
+                    {
+                        "id": "b_brand_visuals",
+                        "name": "Brand Visuals",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The brand name Dove and brand logo are visible at [00:00:00]-[00:00:10]"
+                    },
+                    {
+                        "id": "b_brand_visuals_1st_5_secs",
+                        "name": "Brand Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "Branding, defined as the brand name or brand logo are shown in-situation or overlaid in the video.",
+                        "detected": true,
+                        "llm_explanation": "The Dove logo is visible in the top right corner throughout the video, starting from [00:00:00]."
+                    },
+                    {
+                        "id": "b_product_mention_speech",
+                        "name": "Product Mention (Speech)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The product Dove Men Care is heard at [00:00:09] in the speech of the video."
+                    },
+                    {
+                        "id": "b_product_mention_speech_1st_5_secs",
+                        "name": "Product Mention (Speech) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are heard or mentioned in the audi or speech in the the video.",
+                        "detected": false,
+                        "llm_explanation": "None of the products Dove Men Care, Dove Men +Care, Dove Men + Care or product categories Deodorant are mentioned in the speech of the video."
+                    },
+                    {
+                        "id": "b_product_mention_text",
+                        "name": "Product Mention (Text)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "The product Dove Men +Care is present in text overlay at [00:00:08]-[00:00:10]"
+                    },
+                    {
+                        "id": "b_product_mention_text_1st_5_secs",
+                        "name": "Product Mention (Text) (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "The branded product names or generic product categories are present in any text or overlay in the video.",
+                        "detected": false,
+                        "llm_explanation": "None of the products Dove Men Care, Dove Men +Care, Dove Men + Care, or product categories Deodorant are present in any text or overlay in the first 5 seconds of the video."
+                    },
+                    {
+                        "id": "b_product_visuals",
+                        "name": "Product Visuals",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": true,
+                        "llm_explanation": "The product Dove Men +Care deodorant is visually present at [00:00:08]-[00:00:10]"
+                    },
+                    {
+                        "id": "b_product_visuals_1st_5_secs",
+                        "name": "Product Visuals (First 5 seconds)",
+                        "category": "Brand",
+                        "criteria": "A product or branded packaging is visually present at any time in the video. Where the product is a service a relevant substitute should be shown such as via a branded app or branded service personnel.",
+                        "detected": true,
+                        "llm_explanation": "A stick of Dove Men+Care deodorant is shown at [00:00:06]-[00:00:08]."
+                    },
+                    {
+                        "id": "c_overall_pacing",
+                        "name": "Overall Pacing",
+                        "category": "Connect",
+                        "criteria": "The pace of the video is greater than 2 seconds per shot/frame.",
+                        "detected": false,
+                        "llm_explanation": "The pace of video is less than 2 seconds per shot/frame."
+                    },
+                    {
+                        "id": "c_presence_of_people",
+                        "name": "Presence of People",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity at any time in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "People are present in the video at [00:00:00]-[00:00:01] and [00:00:03]-[00:00:07]"
+                    },
+                    {
+                        "id": "c_presence_of_people_1st_5_secs",
+                        "name": "Presence of People (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "People are shown in any capacity in the video. Any human body parts are acceptable to pass this guideline. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "A man is present from [00:00:00] to [00:00:02] and again from [00:00:03] to [00:00:08]."
+                    },
+                    {
+                        "id": "c_visible_face",
+                        "name": "Visible Face (First 5 seconds)",
+                        "category": "Connect",
+                        "criteria": "At least one human face is present in the video. Alternate representations of people such as Animations or Cartoons ARE acceptable.",
+                        "detected": true,
+                        "llm_explanation": "A man's face is visible from [00:00:00] to [00:00:01], and again at [00:00:03] and [00:00:06]."
+                    },
+                    {
+                        "id": "c_visible_face_close_up",
+                        "name": "Visible Face (Close Up)",
+                        "category": "Connect",
+                        "criteria": "There is a close up of a human face at any time in the video.",
+                        "detected": true,
+                        "llm_explanation": "There is a close up of a human face at [00:00:00]-[00:00:01], [00:00:03]-[00:00:04] and [00:00:05]-[00:00:07]"
+                    },
+                    {
+                        "id": "d_audio_speech_early_1st_5_secs",
+                        "name": "Audio Early (First 5 seconds)",
+                        "category": "Direct",
+                        "criteria": "Speech is detected in the audio of the video.",
+                        "detected": true,
+                        "llm_explanation": "Speech is present in the video from [00:00:00] to [00:00:01]."
+                    },
+                    {
+                        "id": "d_call_to_action_speech",
+                        "name": "Call To Action (Speech)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is heard or mentioned in the audio or speech at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There are no call to actions heard or mentioned in the speech of the video."
+                    },
+                    {
+                        "id": "d_call_to_action_text",
+                        "name": "Call To Action (Text)",
+                        "category": "Direct",
+                        "criteria": "A 'Call To Action' phrase is detected in the video supers (overlaid text) at any time in the video.",
+                        "detected": false,
+                        "llm_explanation": "There are no call to actions detected in any text overlay at any time in the video."
+                    }
+                ]
+            }
+        }
+    ],
+    "prompt_params": {
+        "brand_name": "Dove",
+        "brand_variations": [
+            "Dove Men"
+        ],
+        "branded_products": [
+            "Dove Men Care",
+            "Dove Men +Care",
+            "Dove Men + Care"
+        ],
+        "branded_products_categories": [
+            "Deodorant"
+        ],
+        "branded_call_to_actions": []
+    },
+    "llm_params": {
+        "model_name": "gemini-1.5-pro-002",
+        "location": "us-central1",
+        "generation_config": {
+            "max_output_tokens": 8192,
+            "temperature": 1,
+            "top_p": 0.95
+        },
+        "modality": {
+            "type": "video",
+            "video_uri": "gs://abcd_unilever/videos_junio/04_Videoloop 10s Dove Invisible.mp4"
+        }
+    }
+}
